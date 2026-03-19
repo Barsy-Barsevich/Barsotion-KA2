@@ -1,0 +1,39 @@
+Added Component: Designator=X?(CONN_JST_XH_B2B-XH-A_1x02_P2.50mm)
+Add Net: Net with name "JTAG_TRST" already exists
+Add Net: Net with name "NetC?_2" already exists
+Add Net: Net with name "NetC?_2" already exists
+Add Net: Net with name "NetC?_2" already exists
+Add Net: Net with name "NetR?_1" already exists
+Add Net: Net with name "NetVD?_K" already exists
+Added Member To Class: ClassName=podstava1_3 Member=Component C? Ceramic capacitor, 0.1uF, X5R, ±10%, 6.3V, 0402, -55...+125°C
+Added Member To Class: ClassName=podstava1_3 Member=Component C? Ceramic capacitor, 10uF, X5R, ±10%, 6.3V, 0402, -55...+125°C
+Added Member To Class: ClassName=podstava1_3 Member=Component C? Ceramic capacitor, 0.1uF, X5R, ±10%, 16V, 0402, -55...+125°C
+Added Member To Class: ClassName=podstava1_3 Member=Component C? Ceramic capacitor, 10uF, X5R, ±10%, 6.3V, 0402, -55...+125°C
+Added Member To Class: ClassName=podstava1_3 Member=Component C? Ceramic capacitor, 22uF, X5R, ±10%, 6.3V, 0402, -55...+125°C
+Added Member To Class: ClassName=podstava1_3 Member=Component C? Ceramic capacitor, 0.1uF, X5R, ±10%, 16V, 0402, -55...+125°C
+Added Member To Class: ClassName=podstava1_3 Member=Component C? Ceramic capacitor, 0.1uF, X5R, ±10%, 6.3V, 0402, -55...+125°C
+Added Member To Class: ClassName=podstava1_3 Member=Component C? Ceramic capacitor, 0.1uF, X5R, ±10%, 6.3V, 0402, -55...+125°C
+Added Member To Class: ClassName=podstava1_3 Member=Component C? Ceramic capacitor, 0.1uF, X5R, ±10%, 16V, 0402, -55...+125°C
+Added Member To Class: ClassName=podstava1_3 Member=Component C? Ceramic capacitor, 0.1uF, X5R, ±10%, 16V, 0402, -55...+125°C
+Added Member To Class: ClassName=podstava1_6 Member=Component C? Ceramic capacitor, 100nF, X5R, ±10%, 16V, 0402, -55...+125°C
+Added Member To Class: ClassName=podstava1_6 Member=Component C? Ceramic capacitor, 100nF, X5R, ±10%, 16V, 0402, -55...+125°C
+Added Member To Class: ClassName=podstava1_6 Member=Component C? Ceramic capacitor, 1uF, X5R, ±10%, 6.3V, 0402, -55...+125°C
+Added Member To Class: ClassName=podstava1_6 Member=Component C? Ceramic capacitor, 100nF, X5R, ±10%, 16V, 0402, -55...+125°C
+Added Member To Class: ClassName=podstava1_6 Member=Component C? Ceramic capacitor, 1uF, X5R, ±10%, 6.3V, 0402, -55...+125°C
+Added Member To Class: ClassName=podstava1_6 Member=Component C? Ceramic capacitor, 1uF, X5R, ±10%, 6.3V, 0402, -55...+125°C
+Added Member To Class: ClassName=podstava1_3 Member=Component R?
+Added Member To Class: ClassName=podstava1_3 Member=Component R?
+Added Member To Class: ClassName=podstava1_5 Member=Component R?
+Added Member To Class: ClassName=podstava1_6 Member=Component R?
+Added Member To Class: ClassName=podstava1_6 Member=Component R?
+Added Member To Class: ClassName=podstava1_6 Member=Component R?
+Added Member To Class: ClassName=podstava1_6 Member=Component R?
+Added Member To Class: ClassName=podstava1_6 Member=Component R?
+Added Member To Class: ClassName=podstava1_6 Member=Component R?
+Added Member To Class: ClassName=podstava1_4 Member=Component VD? 1N4148
+Added Member To Class: ClassName=podstava1_4 Member=Component VD? 1N4148
+Added Member To Class: ClassName=podstava1_5 Member=Component X? Connector_JST_XH_B2B-XH-A_1x02_2.50mm
+Added Member To Class: ClassName=podstava1_5 Member=Component X? "Áàòàðåÿ 3.7Â"
+Added Member To Class: ClassName=podstava1_5 Member=Component X? USB Type C, 3A
+Added Member To Class: ClassName=podstava1_6 Member=Component X? "Ðàçúåì UART"
+Added Member To Class: ClassName=podstava1_6 Member=Component X? Connector, 2pin, 2.5 mm, 250V, 3A

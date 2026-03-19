@@ -1,0 +1,14 @@
+Removed Pin From Net: NetName=+5V_USB Pin=D?-R12
+Removed Pin From Net: NetName=DI_P Pin=D?-T12
+Removed Pin From Net: NetName=DI_N Pin=D?-T13
+Added Pin To Net: NetName=+5V_USB Pin=D3-R12
+Added Pin To Net: NetName=DI_P Pin=D3-T12
+Added Pin To Net: NetName=DI_N Pin=D3-T13
+Add Net: Net with name "NetR?_1" already exists
+Add Net: Net with name "NetVD?_K" already exists
+Added Member To Class: ClassName=podstava1_6 Member=Component * MountingHole_3mm_Valoitus
+Added Member To Class: ClassName=podstava1_6 Member=Component * MountingHole_3mm_Valoitus
+Added Member To Class: ClassName=podstava1_6 Member=Component * MountingHole_3mm_Valoitus
+Added Member To Class: ClassName=podstava1_5 Member=Component R?
+Added Member To Class: ClassName=podstava1_4 Member=Component VD? 1N4148
+Added Member To Class: ClassName=podstava1_4 Member=Component VD? 1N4148

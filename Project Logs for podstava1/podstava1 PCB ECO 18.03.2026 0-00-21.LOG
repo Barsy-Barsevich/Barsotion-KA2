@@ -1,0 +1,129 @@
+Added Component: Designator=C?(Capacitor_1206)
+Add component (AddParameter): Name = "HelpURL"; Value = "https://www.digikey.com/product-detail/en/yageo/CC1206KRX7R9BB104/311-1179-1-ND/303089"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1206"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = "CC1206KRX7R9BB104"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Temperature"; Value = "-55...+125°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "TypeCapacitor"; Value = "Ceramic capacitor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "TypeDielectric"; Value = "X7R"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100?F"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ValueManufacturerPartNumber"; Value = "Ceramic capacitor, 100?F, X7R, ±10%, 50V, 1206, -55...+125°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage"; Value = "50V"; VariantName = "[No Variations]"
+Added Component: Designator=C?(Capacitor_0402)
+Add component (AddParameter): Name = "HelpURL"; Value = "https://www.digikey.com/product-detail/en/yageo/CC0402KRX7R7BB104/311-1338-1-ND/2103122"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0402"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = "CC0402KRX7R7BB104"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Temperature"; Value = "-55...+125°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "TypeCapacitor"; Value = "Ceramic capacitor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "TypeDielectric"; Value = "X7R"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10?F"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ValueManufacturerPartNumber"; Value = "Ceramic capacitor, 10?F, X7R, ±10%, 16V, 0402, -55...+125°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage"; Value = "16V"; VariantName = "[No Variations]"
+Added Component: Designator=D?(SOT23-6)
+Add component (AddParameter): Name = "Manufacturer"; Value = "UMW"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mfr.Part"; Value = "TP4057"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "TP4057"; VariantName = "[No Variations]"
+Added Component: Designator=R?(Capacitor_0402)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0402"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = "RC0402JR-07100RL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1k"; VariantName = "[No Variations]"
+Added Component: Designator=R?(Capacitor_0402)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0402"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = "RC0402JR-07100RL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "5.1k"; VariantName = "[No Variations]"
+Added Component: Designator=R?(Capacitor_0402)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0402"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = "RC0402JR-07100RL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "5.1k"; VariantName = "[No Variations]"
+Added Component: Designator=VD?(LED: 0603Y)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Diodes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mfr.Part"; Value = "1N4148W-7-F"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "LED"; VariantName = "[No Variations]"
+Added Component: Designator=VD?(LED: 0603Y)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Diodes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mfr.Part"; Value = "1N4148W-7-F"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "LED"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=C?-1
+Added Pin To Net: NetName=GND Pin=C?-1
+Added Pin To Net: NetName=+5V_USB Pin=C?-2
+Added Pin To Net: NetName=GND Pin=D?-2
+Added Pin To Net: NetName=+5V_USB Pin=D?-4
+Added Pin To Net: NetName=GND Pin=R?-1
+Added Pin To Net: NetName=+5V_USB Pin=VD?-A
+Added Pin To Net: NetName=+5V_USB Pin=VD?-A
+Added Pin To Net: NetName=GND Pin=VD?-S
+Added Pin To Net: NetName=GND Pin=VD?-S
+Added Pin To Net: NetName=GND Pin=VD?-S
+Added Pin To Net: NetName=+3.7V Pin=C?-2
+Added Pin To Net: NetName=+3.7V Pin=D?-3
+Added Pin To Net: NetName=+3.7V Pin=R?-1
+Added Pin To Net: NetName=+3.7V Pin=X?-1
+Added Pin To Net: NetName=+3.7V Pin=X?-1
+Added Net: Name=+3.7V
+Add Net: Net with name "JTAG_TRST" already exists
+Add Net: Net with name "NetC?_2" already exists
+Add Net: Net with name "NetC?_2" already exists
+Add Net: Net with name "NetC?_2" already exists
+Add Net: Net with name "NetC?_2" already exists
+Add Net: Net with name "NetD?_1" already exists
+Added Pin To Net: NetName=NetD?_5 Pin=D?-5
+Added Pin To Net: NetName=NetD?_5 Pin=R?-1
+Added Net: Name=NetD?_5
+Added Pin To Net: NetName=NetD?_6 Pin=D?-6
+Added Pin To Net: NetName=NetD?_6 Pin=R?-2
+Added Net: Name=NetD?_6
+Add Net: Net with name "NetR?_1" already exists
+Added Pin To Net: NetName=NetR?_2 Pin=R?-2
+Added Pin To Net: NetName=NetR?_2 Pin=VD?-K
+Added Net: Name=NetR?_2
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetVD?_K" already exists
+Added Member To Class: ClassName=podstava1_3 Member=Component C? Ceramic capacitor, 0.1uF, X5R, ±10%, 6.3V, 0402, -55...+125°C
+Added Member To Class: ClassName=podstava1_3 Member=Component C? Ceramic capacitor, 0.1uF, X5R, ±10%, 16V, 0402, -55...+125°C
+Added Member To Class: ClassName=podstava1_3 Member=Component C? Ceramic capacitor, 0.1uF, X5R, ±10%, 16V, 0402, -55...+125°C
+Added Member To Class: ClassName=podstava1_3 Member=Component C? Ceramic capacitor, 10uF, X5R, ±10%, 6.3V, 0402, -55...+125°C
+Added Member To Class: ClassName=podstava1_3 Member=Component C? Ceramic capacitor, 0.1uF, X5R, ±10%, 16V, 0402, -55...+125°C
+Added Member To Class: ClassName=podstava1_3 Member=Component C? Ceramic capacitor, 0.1uF, X5R, ±10%, 16V, 0402, -55...+125°C
+Added Member To Class: ClassName=podstava1_3 Member=Component C? Ceramic capacitor, 0.1uF, X5R, ±10%, 6.3V, 0402, -55...+125°C
+Added Member To Class: ClassName=podstava1_3 Member=Component C? Ceramic capacitor, 10uF, X5R, ±10%, 6.3V, 0402, -55...+125°C
+Added Member To Class: ClassName=podstava1_3 Member=Component C? Ceramic capacitor, 0.1uF, X5R, ±10%, 6.3V, 0402, -55...+125°C
+Added Member To Class: ClassName=podstava1_3 Member=Component C? Ceramic capacitor, 22uF, X5R, ±10%, 6.3V, 0402, -55...+125°C
+Added Member To Class: ClassName=podstava1_5 Member=Component C? Ceramic capacitor, 100?F, X7R, ±10%, 50V, 1206, -55...+125°C
+Added Member To Class: ClassName=podstava1_5 Member=Component C? Ceramic capacitor, 0.1?F, X7R, ±10%, 16V, 0402, -55...+125°C
+Added Member To Class: ClassName=podstava1_6 Member=Component C? Ceramic capacitor, 100nF, X5R, ±10%, 16V, 0402, -55...+125°C
+Added Member To Class: ClassName=podstava1_6 Member=Component C? Ceramic capacitor, 100nF, X5R, ±10%, 16V, 0402, -55...+125°C
+Added Member To Class: ClassName=podstava1_6 Member=Component C? Ceramic capacitor, 1uF, X5R, ±10%, 6.3V, 0402, -55...+125°C
+Added Member To Class: ClassName=podstava1_6 Member=Component C? Ceramic capacitor, 1uF, X5R, ±10%, 6.3V, 0402, -55...+125°C
+Added Member To Class: ClassName=podstava1_6 Member=Component C? Ceramic capacitor, 1uF, X5R, ±10%, 6.3V, 0402, -55...+125°C
+Added Member To Class: ClassName=podstava1_6 Member=Component C? Ceramic capacitor, 100nF, X5R, ±10%, 16V, 0402, -55...+125°C
+Added Member To Class: ClassName=podstava1_5 Member=Component D? DW01A
+Added Member To Class: ClassName=podstava1_5 Member=Component D? USBLC6-2P6
+Added Member To Class: ClassName=podstava1_3 Member=Component R?
+Added Member To Class: ClassName=podstava1_3 Member=Component R?
+Added Member To Class: ClassName=podstava1_5 Member=Component R?
+Added Member To Class: ClassName=podstava1_5 Member=Component R?
+Added Member To Class: ClassName=podstava1_5 Member=Component R?
+Added Member To Class: ClassName=podstava1_5 Member=Component R?
+Added Member To Class: ClassName=podstava1_5 Member=Component R?
+Added Member To Class: ClassName=podstava1_5 Member=Component R?
+Added Member To Class: ClassName=podstava1_6 Member=Component R?
+Added Member To Class: ClassName=podstava1_6 Member=Component R?
+Added Member To Class: ClassName=podstava1_6 Member=Component R?
+Added Member To Class: ClassName=podstava1_6 Member=Component R?
+Added Member To Class: ClassName=podstava1_6 Member=Component R?
+Added Member To Class: ClassName=podstava1_6 Member=Component R?
+Added Member To Class: ClassName=podstava1_4 Member=Component VD? 1N4148
+Added Member To Class: ClassName=podstava1_4 Member=Component VD? 1N4148
+Added Member To Class: ClassName=podstava1_5 Member=Component VD? LED_0603_Y
+Added Member To Class: ClassName=podstava1_5 Member=Component VD? LED_0603_Y
+Added Member To Class: ClassName=podstava1_5 Member=Component VD? TM30N03ADF
+Added Member To Class: ClassName=podstava1_5 Member=Component X? USB Type C, 3A
+Added Member To Class: ClassName=podstava1_5 Member=Component X? "Áàòàðåÿ 3.7Â"
+Added Member To Class: ClassName=podstava1_6 Member=Component X? Connector, 2pin, 2.5 mm, 250V, 3A
+Added Rule: Name=Schematic Supply Nets_7

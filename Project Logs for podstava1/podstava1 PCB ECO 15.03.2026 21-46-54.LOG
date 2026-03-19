@@ -1,0 +1,12 @@
+Added Component: Designator=*(MountingHole_Valoitus_3.2_5mm)
+Added Component: Designator=*(MountingHole_Valoitus_3.2_5mm)
+Added Component: Designator=*(MountingHole_Valoitus_3.2_5mm)
+Added Component: Designator=*(MountingHole_Valoitus_3.2_5mm)
+Add Net: Net with name "NetR?_1" already exists
+Add Net: Net with name "NetVD?_K" already exists
+Added Member To Class: ClassName=podstava1_6 Member=Component * MountingHole_3mm_Valoitus
+Added Member To Class: ClassName=podstava1_6 Member=Component * MountingHole_3mm_Valoitus
+Added Member To Class: ClassName=podstava1_6 Member=Component * MountingHole_3mm_Valoitus
+Added Member To Class: ClassName=podstava1_5 Member=Component R?
+Added Member To Class: ClassName=podstava1_4 Member=Component VD? 1N4148
+Added Member To Class: ClassName=podstava1_4 Member=Component VD? 1N4148
